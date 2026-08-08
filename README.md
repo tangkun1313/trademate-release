@@ -1,12 +1,5 @@
 # TradeMate Release
 
-这是 TradeMate Windows 安装包与新手教程的分发仓库，不包含产品源码。
+GitHub Releases 分发方案已停止，本仓库不再提供安装包或教程文件。
 
-## 发布文件
-
-- `TradeMate-Setup-1.0.0.exe`
-  - SHA-256: `947A382397949D22AE54F6FED977FB268CCE9D58795CC3F73A9CC359F1AFEF71`
-- `TradeMate_新手上手教程_1.0.0.pdf`
-  - SHA-256: `AF986D73AABBE9F6EC667F4521B36130E3AC12017089810F87C273774F5FC78F`
-
-请只从本仓库的 GitHub Releases 页面下载，并在使用前核对 SHA-256。
+如需获取 TradeMate Windows 安装包，请通过 TradeMate 官方网站展示的人工联系渠道获取，并按官网提供的信息核对文件 SHA-256。
